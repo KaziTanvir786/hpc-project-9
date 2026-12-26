@@ -1,0 +1,11 @@
+run_id,matrix,catalog_spd,symmetry_relative_error,eligible,smallest_eigenvalue_estimate,reason
+20261224T005417Z_28f8bec6,HB/bcsstk08,True,0.0,True,2946.4105189008583,
+20261224T005417Z_28f8bec6,HB/bcsstk27,True,0.0,True,143.56464428455874,
+20261224T005417Z_28f8bec6,HB/beause,False,,False,,not catalog-marked SPD
+20261224T005417Z_28f8bec6,HB/beacxc,False,,False,,not catalog-marked SPD
+20261224T005417Z_28f8bec6,HB/bcsstm27,False,0.0,False,,not catalog-marked SPD
+20261224T005417Z_28f8bec6,HB/bcsstm13,False,0.0,False,,not catalog-marked SPD
+20261224T005417Z_28f8bec6,HB/bcsstk21,True,0.0,,,not screened; two numerically eligible SPD matrices were already found
+20261224T005417Z_28f8bec6,HB/bcsstk28,True,0.0,,,not screened; two numerically eligible SPD matrices were already found
+20261224T005417Z_28f8bec6,HB/bcsstk33,False,0.0,False,,not catalog-marked SPD
+20261224T005417Z_28f8bec6,HB/bcsstm25,True,0.0,,,not screened; two numerically eligible SPD matrices were already found

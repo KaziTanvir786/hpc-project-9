@@ -1,0 +1,49 @@
+check,status,detail
+ten real matrices,pass,10
+exact 4/4/2 corpus categories,pass,"{'irregular': 4, 'balanced': 4, 'structured': 2}"
+expected unique sparsity-pattern count,pass,9
+fixed cohort is from the documented HB group,pass,1
+final-run structured spy-review evidence gate,pass,"{'final_run': True, 'structured_evidence': ['spy-reviewed: the plot shows a dominant main diagonal and a small set of narrow, regularly spaced parallel diagonal bands.', 'spy-reviewed: the plot shows several narrow offset diagonal bands with localized block-like couplings, consistent with structured sparsity.']}"
+CPU and cuSPARSE correctness for real matrices,pass,0
+all six correctness outcomes for HB/bcsstk08,pass,[]
+all six completed timings for HB/bcsstk08,pass,[]
+no required-method memory skips for HB/bcsstk08,pass,[]
+all six correctness outcomes for HB/bcsstk21,pass,[]
+all six completed timings for HB/bcsstk21,pass,[]
+no required-method memory skips for HB/bcsstk21,pass,[]
+all six correctness outcomes for HB/bcsstk27,pass,[]
+all six completed timings for HB/bcsstk27,pass,[]
+no required-method memory skips for HB/bcsstk27,pass,[]
+all six correctness outcomes for HB/bcsstk28,pass,[]
+all six completed timings for HB/bcsstk28,pass,[]
+no required-method memory skips for HB/bcsstk28,pass,[]
+all six correctness outcomes for HB/bcsstk33,pass,[]
+all six completed timings for HB/bcsstk33,pass,[]
+no required-method memory skips for HB/bcsstk33,pass,[]
+all six correctness outcomes for HB/bcsstm13,pass,[]
+all six completed timings for HB/bcsstm13,pass,[]
+no required-method memory skips for HB/bcsstm13,pass,[]
+all six correctness outcomes for HB/bcsstm25,pass,[]
+all six completed timings for HB/bcsstm25,pass,[]
+no required-method memory skips for HB/bcsstm25,pass,[]
+all six correctness outcomes for HB/bcsstm27,pass,[]
+all six completed timings for HB/bcsstm27,pass,[]
+no required-method memory skips for HB/bcsstm27,pass,[]
+all six correctness outcomes for HB/beacxc,pass,[]
+all six completed timings for HB/beacxc,pass,[]
+no required-method memory skips for HB/beacxc,pass,[]
+all six correctness outcomes for HB/beause,pass,[]
+all six completed timings for HB/beause,pass,[]
+no required-method memory skips for HB/beause,pass,[]
+raw sample rows exist for every required matrix-method pair,pass,[]
+raw repeated timing samples exist,pass,90
+one GPU and float64 precision,pass,"{'gpus': 1, 'precisions': ['float64']}"
+at least 100 raw samples per measured method,pass,100
+measured pattern-to-format guide generated,pass,/content/drive/MyDrive/Colab Notebooks/hpc_project/results/tables/pattern_to_format_guide_20261224T005417Z_28f8bec6.md
+CUDA source and study-helper fingerprints recorded,pass,"{'cuda_source_sha256': '1c6312fab4ff5827cb8b79a78ddb200194d0cea9b3b41a7fc253b1d2e31ffb0d', 'protocol_sha256': '36443fbb3f06475a9f61f4e004e3369faf175d1846d1357e72f29e812890442f', 'notebook_sha256': '54b52d4bd414511d0af8c0f4538672d8526952c3e06e773b78d3c296800c390f', 'notebook_fingerprint_scope': 'ordered_cell_source_v1', 'study_helpers_sha256': '5a3c343cd4b00dc21bef3db5480a5b0cc8f6d0c4c415d1deb8c93e10cf3c8bdd'}"
+final-run protocol/notebook fingerprint gate,pass,"{'final_run': True, 'fingerprints': {'cuda_source_sha256': '1c6312fab4ff5827cb8b79a78ddb200194d0cea9b3b41a7fc253b1d2e31ffb0d', 'protocol_sha256': '36443fbb3f06475a9f61f4e004e3369faf175d1846d1357e72f29e812890442f', 'notebook_sha256': '54b52d4bd414511d0af8c0f4538672d8526952c3e06e773b78d3c296800c390f', 'notebook_fingerprint_scope': 'ordered_cell_source_v1', 'study_helpers_sha256': '5a3c343cd4b00dc21bef3db5480a5b0cc8f6d0c4c415d1deb8c93e10cf3c8bdd'}}"
+all CG methods converge to the declared true-residual tolerance,pass,2 selected SPD matrices
+custom and cuSPARSE CG outcomes for HB/bcsstk08,pass,"['csr_vector', 'cusparse']"
+CG residual histories for HB/bcsstk08,pass,"['csr_vector', 'cusparse']"
+custom and cuSPARSE CG outcomes for HB/bcsstk27,pass,"['csr_vector', 'cusparse']"
+CG residual histories for HB/bcsstk27,pass,"['csr_vector', 'cusparse']"

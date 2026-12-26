@@ -1,0 +1,249 @@
+{
+  "run_id": "20261224T005417Z_28f8bec6",
+  "study_version": "2.1",
+  "matrix_corpus_mode": "fixed_hb_v1_cohort",
+  "final_run": true,
+  "accepted": true,
+  "checks": [
+    {
+      "check": "ten real matrices",
+      "status": "pass",
+      "detail": "10"
+    },
+    {
+      "check": "exact 4/4/2 corpus categories",
+      "status": "pass",
+      "detail": "{'irregular': 4, 'balanced': 4, 'structured': 2}"
+    },
+    {
+      "check": "expected unique sparsity-pattern count",
+      "status": "pass",
+      "detail": "9"
+    },
+    {
+      "check": "fixed cohort is from the documented HB group",
+      "status": "pass",
+      "detail": "1"
+    },
+    {
+      "check": "final-run structured spy-review evidence gate",
+      "status": "pass",
+      "detail": "{'final_run': True, 'structured_evidence': ['spy-reviewed: the plot shows a dominant main diagonal and a small set of narrow, regularly spaced parallel diagonal bands.', 'spy-reviewed: the plot shows several narrow offset diagonal bands with localized block-like couplings, consistent with structured sparsity.']}"
+    },
+    {
+      "check": "CPU and cuSPARSE correctness for real matrices",
+      "status": "pass",
+      "detail": "0"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstk08",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstk08",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstk08",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstk21",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstk21",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstk21",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstk27",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstk27",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstk27",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstk28",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstk28",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstk28",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstk33",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstk33",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstk33",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstm13",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstm13",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstm13",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstm25",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstm25",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstm25",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/bcsstm27",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/bcsstm27",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/bcsstm27",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/beacxc",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/beacxc",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/beacxc",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six correctness outcomes for HB/beause",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "all six completed timings for HB/beause",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "no required-method memory skips for HB/beause",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "raw sample rows exist for every required matrix-method pair",
+      "status": "pass",
+      "detail": "[]"
+    },
+    {
+      "check": "raw repeated timing samples exist",
+      "status": "pass",
+      "detail": "90"
+    },
+    {
+      "check": "one GPU and float64 precision",
+      "status": "pass",
+      "detail": "{'gpus': 1, 'precisions': ['float64']}"
+    },
+    {
+      "check": "at least 100 raw samples per measured method",
+      "status": "pass",
+      "detail": "100"
+    },
+    {
+      "check": "measured pattern-to-format guide generated",
+      "status": "pass",
+      "detail": "/content/drive/MyDrive/Colab Notebooks/hpc_project/results/tables/pattern_to_format_guide_20261224T005417Z_28f8bec6.md"
+    },
+    {
+      "check": "CUDA source and study-helper fingerprints recorded",
+      "status": "pass",
+      "detail": "{'cuda_source_sha256': '1c6312fab4ff5827cb8b79a78ddb200194d0cea9b3b41a7fc253b1d2e31ffb0d', 'protocol_sha256': '36443fbb3f06475a9f61f4e004e3369faf175d1846d1357e72f29e812890442f', 'notebook_sha256': '54b52d4bd414511d0af8c0f4538672d8526952c3e06e773b78d3c296800c390f', 'notebook_fingerprint_scope': 'ordered_cell_source_v1', 'study_helpers_sha256': '5a3c343cd4b00dc21bef3db5480a5b0cc8f6d0c4c415d1deb8c93e10cf3c8bdd'}"
+    },
+    {
+      "check": "final-run protocol/notebook fingerprint gate",
+      "status": "pass",
+      "detail": "{'final_run': True, 'fingerprints': {'cuda_source_sha256': '1c6312fab4ff5827cb8b79a78ddb200194d0cea9b3b41a7fc253b1d2e31ffb0d', 'protocol_sha256': '36443fbb3f06475a9f61f4e004e3369faf175d1846d1357e72f29e812890442f', 'notebook_sha256': '54b52d4bd414511d0af8c0f4538672d8526952c3e06e773b78d3c296800c390f', 'notebook_fingerprint_scope': 'ordered_cell_source_v1', 'study_helpers_sha256': '5a3c343cd4b00dc21bef3db5480a5b0cc8f6d0c4c415d1deb8c93e10cf3c8bdd'}}"
+    },
+    {
+      "check": "all CG methods converge to the declared true-residual tolerance",
+      "status": "pass",
+      "detail": "2 selected SPD matrices"
+    },
+    {
+      "check": "custom and cuSPARSE CG outcomes for HB/bcsstk08",
+      "status": "pass",
+      "detail": "['csr_vector', 'cusparse']"
+    },
+    {
+      "check": "CG residual histories for HB/bcsstk08",
+      "status": "pass",
+      "detail": "['csr_vector', 'cusparse']"
+    },
+    {
+      "check": "custom and cuSPARSE CG outcomes for HB/bcsstk27",
+      "status": "pass",
+      "detail": "['csr_vector', 'cusparse']"
+    },
+    {
+      "check": "CG residual histories for HB/bcsstk27",
+      "status": "pass",
+      "detail": "['csr_vector', 'cusparse']"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+selection_category,format_family,matrix_wins
+balanced,csr_scalar,1
+balanced,csr_vector,1
+balanced,ell,2
+irregular,csr_vector,4
+structured,csr_vector,1
+structured,ell,1

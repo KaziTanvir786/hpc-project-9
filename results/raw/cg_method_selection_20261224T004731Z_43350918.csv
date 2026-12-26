@@ -1,0 +1,3 @@
+run_id,matrix,selection_rule,selected_custom_method,selected_spmv_median_ms,comparison_method
+20261224T004731Z_43350918,HB/bcsstk08,fastest completed custom SpMV median for this exploratory SPD matrix,csr_vector,0.01557866670191288,cusparse
+20261224T004731Z_43350918,HB/bcsstk27,fastest completed custom SpMV median for this exploratory SPD matrix,csr_vector,0.01639466608564059,cusparse

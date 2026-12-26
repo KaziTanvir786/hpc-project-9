@@ -1,0 +1,3 @@
+run_id,matrix,selection_rule,selected_custom_method,selected_spmv_median_ms,comparison_method
+20261224T005214Z_debe11e4,HB/bcsstk08,locked from exploratory SpMV comparison before final runs,csr_vector,0.014709333578745524,cusparse
+20261224T005214Z_debe11e4,HB/bcsstk27,locked from exploratory SpMV comparison before final runs,csr_vector,0.014943999548753103,cusparse
